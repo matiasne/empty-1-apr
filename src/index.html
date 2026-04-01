@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern HTML/JavaScript boilerplate project">
+    <meta name="keywords" content="html, javascript, boilerplate, frontend">
+    <meta name="author" content="">
+    <title>Test - Modern HTML/JS Boilerplate</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/main.css">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Test - Modern HTML/JS Boilerplate">
+    <meta property="og:description" content="A modern HTML/JavaScript boilerplate project">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Test - Modern HTML/JS Boilerplate">
+    <meta name="twitter:description" content="A modern HTML/JavaScript boilerplate project">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <h1>Test</h1>
+                </div>
+                <ul class="nav__menu">
+                    <li><a href="#home" class="nav__link">Home</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section id="home" class="hero">
+                <div class="container">
+                    <h2 class="hero__title">Welcome to Test</h2>
+                    <p class="hero__description">
+                        A modern, production-ready HTML/JavaScript boilerplate project
+                    </p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary" id="cta-button">Get Started</button>
+                        <button class="btn btn--secondary" id="learn-more">Learn More</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section">
+                <div class="container">
+                    <h2 class="section__title">About This Project</h2>
+                    <div class="features">
+                        <div class="feature">
+                            <h3>Modern JavaScript</h3>
+                            <p>Built with ES6+ features and modern best practices</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Responsive Design</h3>
+                            <p>Mobile-first approach with flexible grid system</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Production Ready</h3>
+                            <p>Configured with Vite, ESLint, and Prettier</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="container">
+                    <h2 class="section__title">Get In Touch</h2>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2024 Test. Built with modern HTML & JavaScript.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Loading indicator -->
+    <div id="loading" class="loading" style="display: none;">
+        <div class="loading__spinner"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

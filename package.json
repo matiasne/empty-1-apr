@@ -1,0 +1,38 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "A modern HTML/JavaScript boilerplate project",
+  "main": "src/js/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix",
+    "format": "prettier --write src/**/*.{html,js,css}",
+    "format:check": "prettier --check src/**/*.{html,js,css}"
+  },
+  "keywords": [
+    "html",
+    "javascript",
+    "boilerplate",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "eslint": "^8.56.0",
+    "@eslint/js": "^8.56.0",
+    "prettier": "^3.1.1",
+    "@vitejs/plugin-legacy": "^5.2.0",
+    "terser": "^5.25.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11"
+  ]
+}
